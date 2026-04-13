@@ -1,0 +1,19 @@
+stainless_steel_shop/
+├── index.php
+├── admin.php
+├── admin_panel.php
+├── forgot_password.php
+├── reset_password.php
+├── logout.php
+├── config.php
+├── style.css
+├── script.js
+├── background.js
+├── get_products.php
+├── like_product.php
+├── add_comment.php
+├── update_location.php
+├── get_location.php
+├── .htaccess
+├── uploads/ (folder - හිස්)
+└── shop.db (SQLite file - auto created)
